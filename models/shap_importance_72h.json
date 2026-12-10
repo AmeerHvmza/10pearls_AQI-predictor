@@ -3,67 +3,67 @@
   "model_name": "random_forest",
   "method": "TreeExplainer mean(|SHAP value|)",
   "n_samples": 100,
-  "generated_at": "2026-12-09T15:55:13.359263+00:00",
+  "generated_at": "2026-12-10T17:40:21.836212+00:00",
   "features": [
     {
       "feature": "month_cos",
-      "mean_abs_shap": 29.891968349527755
-    },
-    {
-      "feature": "aqi_rmin_3h",
-      "mean_abs_shap": 7.092877494606752
-    },
-    {
-      "feature": "pm10",
-      "mean_abs_shap": 4.90486223654748
-    },
-    {
-      "feature": "aqi_rmax_24h",
-      "mean_abs_shap": 4.404601446753323
-    },
-    {
-      "feature": "aqi_rmean_3h",
-      "mean_abs_shap": 3.967957861429657
-    },
-    {
-      "feature": "pm2_5",
-      "mean_abs_shap": 3.682405736207166
-    },
-    {
-      "feature": "o3",
-      "mean_abs_shap": 2.698261752008763
-    },
-    {
-      "feature": "aqi_lag_48h",
-      "mean_abs_shap": 2.510989048127585
-    },
-    {
-      "feature": "pressure",
-      "mean_abs_shap": 1.945659579928789
-    },
-    {
-      "feature": "aqi_lag_1h",
-      "mean_abs_shap": 1.5453826708097185
+      "mean_abs_shap": 16.24368319215317
     },
     {
       "feature": "no2",
-      "mean_abs_shap": 1.5404460565069686
-    },
-    {
-      "feature": "month_sin",
-      "mean_abs_shap": 1.502615029778449
-    },
-    {
-      "feature": "co",
-      "mean_abs_shap": 1.4523887645528795
+      "mean_abs_shap": 4.7615487956218825
     },
     {
       "feature": "aqi_rmin_12h",
-      "mean_abs_shap": 1.3876857050376532
+      "mean_abs_shap": 3.716184392144719
     },
     {
-      "feature": "aqi_rmax_3h",
-      "mean_abs_shap": 1.2398887072332692
+      "feature": "aqi_rmin_3h",
+      "mean_abs_shap": 3.035160997098905
+    },
+    {
+      "feature": "so2",
+      "mean_abs_shap": 2.927638186990405
+    },
+    {
+      "feature": "o3",
+      "mean_abs_shap": 2.8423215693667845
+    },
+    {
+      "feature": "aqi_lag_48h",
+      "mean_abs_shap": 2.750109603436164
+    },
+    {
+      "feature": "aqi_rmin_6h",
+      "mean_abs_shap": 2.380925636040107
+    },
+    {
+      "feature": "aqi_rmean_3h",
+      "mean_abs_shap": 1.881232133705363
+    },
+    {
+      "feature": "aqi_rmax_24h",
+      "mean_abs_shap": 1.8043308961169797
+    },
+    {
+      "feature": "pm2_5",
+      "mean_abs_shap": 1.653969195126823
+    },
+    {
+      "feature": "pm10",
+      "mean_abs_shap": 1.3537695903178175
+    },
+    {
+      "feature": "temp_humidity",
+      "mean_abs_shap": 1.3248813914969804
+    },
+    {
+      "feature": "pressure",
+      "mean_abs_shap": 1.2095163910643358
+    },
+    {
+      "feature": "co",
+      "mean_abs_shap": 1.1990428846448062
     }
   ]
 }
