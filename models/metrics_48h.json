@@ -4,95 +4,95 @@
   "model_family": "scikit-learn",
   "target_mode": "delta (change from current AQI)",
   "selected_metrics": {
-    "rmse": 34.437047674432755,
-    "mae": 25.30111654782862,
-    "r2": 0.3045217747772824
+    "rmse": 34.407870732272855,
+    "mae": 25.206620230461642,
+    "r2": 0.3043210917714346
   },
   "persistence_baseline": {
-    "rmse": 35.987847716799735,
-    "mae": 22.951778936959762,
-    "r2": 0.24047257202507222
+    "rmse": 36.01839263905348,
+    "mae": 22.988938546216875,
+    "r2": 0.23767195579028622
   },
   "beats_baseline": true,
   "serving": "random_forest",
   "all_candidates": {
     "ridge": {
-      "rmse": 41.61576088279609,
-      "mae": 29.311107707935605,
-      "r2": -0.01565776332344382
+      "rmse": 41.8587633840285,
+      "mae": 29.385105951166928,
+      "r2": -0.029594060732224925
     },
     "random_forest": {
-      "rmse": 34.437047674432755,
-      "mae": 25.30111654782862,
-      "r2": 0.3045217747772824
+      "rmse": 34.407870732272855,
+      "mae": 25.206620230461642,
+      "r2": 0.3043210917714346
     },
     "gradient_boosting": {
-      "rmse": 36.299607660629185,
-      "mae": 26.560320731582664,
-      "r2": 0.22725611752194508
+      "rmse": 36.271370311833635,
+      "mae": 26.580715570050046,
+      "r2": 0.22692582222170898
     },
     "lstm": {
-      "rmse": 35.37063970753586,
-      "mae": 22.960437774658203,
-      "r2": 0.27479714155197144
+      "rmse": 35.31882375622718,
+      "mae": 22.875234603881836,
+      "r2": 0.2753393054008484
     }
   },
   "fold_metrics": [
     {
       "fold": 0,
-      "n_train": 1804,
-      "n_test": 1851,
-      "train_target_mean": 79.17283481152992,
-      "test_target_mean": 124.70377849810913,
-      "rmse": 50.124585561900666,
-      "mae": 40.69845043970215,
-      "r2": -0.08169275339464899
+      "n_train": 1809,
+      "n_test": 1853,
+      "train_target_mean": 79.37216473189608,
+      "test_target_mean": 124.65177873718294,
+      "rmse": 49.88544288715725,
+      "mae": 40.53039136465881,
+      "r2": -0.07424019981119523
     },
     {
       "fold": 1,
-      "n_train": 3655,
-      "n_test": 1851,
-      "train_target_mean": 102.51896032831735,
-      "test_target_mean": 88.08028092922743,
-      "rmse": 39.882065473538674,
-      "mae": 33.50621469325861,
-      "r2": -0.5637850045584425
+      "n_train": 3662,
+      "n_test": 1853,
+      "train_target_mean": 102.67210431458217,
+      "test_target_mean": 87.96422018348625,
+      "rmse": 39.205166624579185,
+      "mae": 32.725598244097526,
+      "r2": -0.5253846505430722
     },
     {
       "fold": 2,
-      "n_train": 5506,
-      "n_test": 1851,
-      "train_target_mean": 98.07268216491097,
-      "test_target_mean": 69.31908914100485,
-      "rmse": 23.520051917228784,
-      "mae": 17.045712909448216,
-      "r2": 0.023617027963765747
+      "n_train": 5515,
+      "n_test": 1853,
+      "train_target_mean": 98.06794052583862,
+      "test_target_mean": 69.19978737182946,
+      "rmse": 23.466977211372367,
+      "mae": 16.680573915621142,
+      "r2": 0.017034436247775564
     },
     {
       "fold": 3,
-      "n_train": 7357,
-      "n_test": 1851,
-      "train_target_mean": 90.97339975533505,
-      "test_target_mean": 60.17855213398163,
-      "rmse": 9.560555554637682,
-      "mae": 7.537660572839775,
-      "r2": 0.5392438251241036
+      "n_train": 7368,
+      "n_test": 1853,
+      "train_target_mean": 90.9535637893594,
+      "test_target_mean": 59.97528332433891,
+      "rmse": 9.662883273179753,
+      "mae": 7.651836066312639,
+      "r2": 0.5275806253004263
     },
     {
       "fold": 4,
-      "n_train": 9208,
-      "n_test": 1851,
-      "train_target_mean": 85.00212011294526,
-      "test_target_mean": 91.1419264626434,
-      "rmse": 34.37878668256627,
-      "mae": 27.71754412389436,
-      "r2": 0.39378683571072937
+      "n_train": 9221,
+      "n_test": 1853,
+      "train_target_mean": 84.92658041427175,
+      "test_target_mean": 91.40043548401061,
+      "rmse": 35.35300562816382,
+      "mae": 28.444701561618093,
+      "r2": 0.3565447589242584
     }
   ],
-  "residual_std": 34.33779454434251,
-  "n_train_rows": 11107,
+  "residual_std": 34.31700658968776,
+  "n_train_rows": 11122,
   "n_cv_splits": 5,
   "n_features": 64,
-  "trained_at": "2026-12-14T18:21:18.432830+00:00",
+  "trained_at": "2026-12-15T22:31:19.444580+00:00",
   "note": "Metrics are out-of-sample from TimeSeriesSplit cross-validation. The deployed artifact is refit on 100% of the data, so these figures estimate its generalisation rather than measure it. Per-fold metrics are included because the earliest expanding-window fold trains on a single season and is scored on another, which dominates the pooled figures. The LSTM candidate is scored on 12-hour sequence windows, a near-identical but not byte-identical subset of the rows the scikit-learn candidates use."
 }
