@@ -3,67 +3,67 @@
   "model_name": "lstm",
   "method": "SHAP (GradientExplainer) mean(|attribution|) over the window",
   "n_samples": 100,
-  "generated_at": "2026-12-16T13:55:02.985292+00:00",
+  "generated_at": "2026-12-17T09:07:37.776995+00:00",
   "features": [
     {
       "feature": "pm10",
-      "mean_abs_shap": 0.13502211908295672
+      "mean_abs_shap": 0.7618951456617409
     },
     {
       "feature": "pm2_5",
-      "mean_abs_shap": 0.06569559723009054
+      "mean_abs_shap": 0.34315977705514195
     },
     {
       "feature": "so2",
-      "mean_abs_shap": 0.05410825299459673
-    },
-    {
-      "feature": "hour_cos",
-      "mean_abs_shap": 0.03840232800843618
-    },
-    {
-      "feature": "dow_sin",
-      "mean_abs_shap": 0.029401512429840293
-    },
-    {
-      "feature": "hour_sin",
-      "mean_abs_shap": 0.02624123124066803
+      "mean_abs_shap": 0.3166012261061898
     },
     {
       "feature": "no",
-      "mean_abs_shap": 0.023760843221331623
-    },
-    {
-      "feature": "is_weekend",
-      "mean_abs_shap": 0.022114435150526787
-    },
-    {
-      "feature": "nh3",
-      "mean_abs_shap": 0.018900365645531565
+      "mean_abs_shap": 0.2324179159032307
     },
     {
       "feature": "dow_cos",
-      "mean_abs_shap": 0.016129730994725453
+      "mean_abs_shap": 0.13617816836466773
     },
     {
-      "feature": "humidity",
-      "mean_abs_shap": 0.010991187550982127
+      "feature": "hour_cos",
+      "mean_abs_shap": 0.11791584155352819
     },
     {
       "feature": "co",
-      "mean_abs_shap": 0.010646466522960812
+      "mean_abs_shap": 0.10101572807741956
+    },
+    {
+      "feature": "humidity",
+      "mean_abs_shap": 0.09317799996470666
     },
     {
       "feature": "no2",
-      "mean_abs_shap": 0.010075881298941642
+      "mean_abs_shap": 0.09044773562947132
     },
     {
-      "feature": "pressure",
-      "mean_abs_shap": 0.00987621495315428
+      "feature": "clouds",
+      "mean_abs_shap": 0.06774554372268236
+    },
+    {
+      "feature": "hour_sin",
+      "mean_abs_shap": 0.06036700301424087
+    },
+    {
+      "feature": "o3",
+      "mean_abs_shap": 0.05038838797506439
+    },
+    {
+      "feature": "is_weekend",
+      "mean_abs_shap": 0.0460987640948709
     },
     {
       "feature": "temp",
-      "mean_abs_shap": 0.009255095935968712
+      "mean_abs_shap": 0.04500276217532246
+    },
+    {
+      "feature": "dow_sin",
+      "mean_abs_shap": 0.0444603381528168
     }
   ]
 }
