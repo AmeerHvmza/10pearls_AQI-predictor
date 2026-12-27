@@ -3,67 +3,67 @@
   "model_name": "gradient_boosting",
   "method": "TreeExplainer mean(|SHAP value|)",
   "n_samples": 100,
-  "generated_at": "2026-12-26T09:21:24.311192+00:00",
+  "generated_at": "2026-12-27T09:46:16.391751+00:00",
   "features": [
     {
       "feature": "month_cos",
-      "mean_abs_shap": 7.996344323430993
-    },
-    {
-      "feature": "pressure",
-      "mean_abs_shap": 4.03401179957158
+      "mean_abs_shap": 10.652879565848675
     },
     {
       "feature": "aqi_rmin_24h",
-      "mean_abs_shap": 3.8808818750719856
-    },
-    {
-      "feature": "aqi_lag_48h",
-      "mean_abs_shap": 3.694870393888511
-    },
-    {
-      "feature": "aqi_rmin_3h",
-      "mean_abs_shap": 3.3868391806439644
-    },
-    {
-      "feature": "so2",
-      "mean_abs_shap": 3.249928130523619
-    },
-    {
-      "feature": "temp_humidity",
-      "mean_abs_shap": 2.849476121534035
+      "mean_abs_shap": 8.053899633150579
     },
     {
       "feature": "wind_speed_lag_24h",
-      "mean_abs_shap": 2.8459813109975896
+      "mean_abs_shap": 4.1304432208163
     },
     {
-      "feature": "pm10",
-      "mean_abs_shap": 2.6834317176290794
+      "feature": "pressure",
+      "mean_abs_shap": 3.757936508534791
     },
     {
-      "feature": "co",
-      "mean_abs_shap": 2.552168449961091
-    },
-    {
-      "feature": "wind_speed",
-      "mean_abs_shap": 2.402609989492781
+      "feature": "aqi_rmin_3h",
+      "mean_abs_shap": 3.6835216722978625
     },
     {
       "feature": "temp",
-      "mean_abs_shap": 2.2983128266334236
+      "mean_abs_shap": 3.191733329939657
     },
     {
-      "feature": "aqi_diff_24h",
-      "mean_abs_shap": 2.197060107999649
+      "feature": "aqi_rmin_12h",
+      "mean_abs_shap": 3.1777291542607595
+    },
+    {
+      "feature": "wind_speed",
+      "mean_abs_shap": 2.923621057668276
     },
     {
       "feature": "wind_speed_lag_6h",
-      "mean_abs_shap": 1.9140487509028474
+      "mean_abs_shap": 2.8849539555375725
+    },
+    {
+      "feature": "pm10",
+      "mean_abs_shap": 2.816302018694887
+    },
+    {
+      "feature": "so2",
+      "mean_abs_shap": 2.7960326769475587
+    },
+    {
+      "feature": "aqi_lag_48h",
+      "mean_abs_shap": 2.6933140657174475
+    },
+    {
+      "feature": "co",
+      "mean_abs_shap": 2.6671684679221848
     },
     {
       "feature": "aqi_rmin_6h",
-      "mean_abs_shap": 1.8964492844994558
+      "mean_abs_shap": 2.450655790311416
+    },
+    {
+      "feature": "temp_humidity",
+      "mean_abs_shap": 2.258232860789571
     }
   ]
 }
