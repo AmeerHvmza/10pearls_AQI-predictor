@@ -3,67 +3,67 @@
   "model_name": "lstm",
   "method": "SHAP (GradientExplainer) mean(|attribution|) over the window",
   "n_samples": 100,
-  "generated_at": "2026-12-30T10:11:14.195111+00:00",
+  "generated_at": "2026-12-31T10:02:27.092226+00:00",
   "features": [
     {
       "feature": "pm10",
-      "mean_abs_shap": 0.2167172897343214
+      "mean_abs_shap": 0.25928277768214075
     },
     {
       "feature": "pm2_5",
-      "mean_abs_shap": 0.10430412450960524
-    },
-    {
-      "feature": "dow_sin",
-      "mean_abs_shap": 0.0577677516060309
+      "mean_abs_shap": 0.12156206176645355
     },
     {
       "feature": "so2",
-      "mean_abs_shap": 0.047992001703062954
+      "mean_abs_shap": 0.08546177447226001
     },
     {
       "feature": "hour_cos",
-      "mean_abs_shap": 0.025621425331911873
+      "mean_abs_shap": 0.05659610639448449
     },
     {
-      "feature": "co",
-      "mean_abs_shap": 0.025575109396813785
-    },
-    {
-      "feature": "dow_cos",
-      "mean_abs_shap": 0.024731517515392626
+      "feature": "dow_sin",
+      "mean_abs_shap": 0.05610561052632989
     },
     {
       "feature": "wind_deg",
-      "mean_abs_shap": 0.024489126846088994
+      "mean_abs_shap": 0.052174201211049265
     },
     {
       "feature": "no",
-      "mean_abs_shap": 0.02219489345814471
-    },
-    {
-      "feature": "o3",
-      "mean_abs_shap": 0.018144995068875385
+      "mean_abs_shap": 0.04405842550908498
     },
     {
       "feature": "no2",
-      "mean_abs_shap": 0.016088935193491617
+      "mean_abs_shap": 0.044055838781806266
+    },
+    {
+      "feature": "dow_cos",
+      "mean_abs_shap": 0.03571819822190567
     },
     {
       "feature": "hour_sin",
-      "mean_abs_shap": 0.014270162936148459
+      "mean_abs_shap": 0.031050319141252957
     },
     {
-      "feature": "humidity",
-      "mean_abs_shap": 0.013625285463906496
-    },
-    {
-      "feature": "is_weekend",
-      "mean_abs_shap": 0.012773525198090663
+      "feature": "co",
+      "mean_abs_shap": 0.0210437498302232
     },
     {
       "feature": "pressure",
-      "mean_abs_shap": 0.011955554945770925
+      "mean_abs_shap": 0.020314546423893867
+    },
+    {
+      "feature": "clouds",
+      "mean_abs_shap": 0.019345382488892632
+    },
+    {
+      "feature": "humidity",
+      "mean_abs_shap": 0.01914476290217256
+    },
+    {
+      "feature": "is_weekend",
+      "mean_abs_shap": 0.01897621520243623
     }
   ]
 }
