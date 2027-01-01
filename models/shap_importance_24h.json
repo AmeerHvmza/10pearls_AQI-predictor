@@ -3,67 +3,67 @@
   "model_name": "lstm",
   "method": "SHAP (GradientExplainer) mean(|attribution|) over the window",
   "n_samples": 100,
-  "generated_at": "2026-12-31T10:02:27.092226+00:00",
+  "generated_at": "2027-01-01T10:33:11.200282+00:00",
   "features": [
     {
       "feature": "pm10",
-      "mean_abs_shap": 0.25928277768214075
-    },
-    {
-      "feature": "pm2_5",
-      "mean_abs_shap": 0.12156206176645355
+      "mean_abs_shap": 0.3962512452621983
     },
     {
       "feature": "so2",
-      "mean_abs_shap": 0.08546177447226001
+      "mean_abs_shap": 0.12633926528541756
     },
     {
-      "feature": "hour_cos",
-      "mean_abs_shap": 0.05659610639448449
-    },
-    {
-      "feature": "dow_sin",
-      "mean_abs_shap": 0.05610561052632989
-    },
-    {
-      "feature": "wind_deg",
-      "mean_abs_shap": 0.052174201211049265
+      "feature": "pm2_5",
+      "mean_abs_shap": 0.12475202554334829
     },
     {
       "feature": "no",
-      "mean_abs_shap": 0.04405842550908498
-    },
-    {
-      "feature": "no2",
-      "mean_abs_shap": 0.044055838781806266
-    },
-    {
-      "feature": "dow_cos",
-      "mean_abs_shap": 0.03571819822190567
-    },
-    {
-      "feature": "hour_sin",
-      "mean_abs_shap": 0.031050319141252957
-    },
-    {
-      "feature": "co",
-      "mean_abs_shap": 0.0210437498302232
-    },
-    {
-      "feature": "pressure",
-      "mean_abs_shap": 0.020314546423893867
-    },
-    {
-      "feature": "clouds",
-      "mean_abs_shap": 0.019345382488892632
+      "mean_abs_shap": 0.09137828822275951
     },
     {
       "feature": "humidity",
-      "mean_abs_shap": 0.01914476290217256
+      "mean_abs_shap": 0.07651327373692766
     },
     {
-      "feature": "is_weekend",
-      "mean_abs_shap": 0.01897621520243623
+      "feature": "no2",
+      "mean_abs_shap": 0.0619774279132192
+    },
+    {
+      "feature": "dow_cos",
+      "mean_abs_shap": 0.06038122614902022
+    },
+    {
+      "feature": "co",
+      "mean_abs_shap": 0.056951355555838745
+    },
+    {
+      "feature": "clouds",
+      "mean_abs_shap": 0.04903598344795379
+    },
+    {
+      "feature": "hour_cos",
+      "mean_abs_shap": 0.037492001424422286
+    },
+    {
+      "feature": "dow_sin",
+      "mean_abs_shap": 0.036418786532679714
+    },
+    {
+      "feature": "pressure",
+      "mean_abs_shap": 0.036140857189899026
+    },
+    {
+      "feature": "wind_speed",
+      "mean_abs_shap": 0.03608923735035053
+    },
+    {
+      "feature": "wind_deg",
+      "mean_abs_shap": 0.03297931323847782
+    },
+    {
+      "feature": "hour_sin",
+      "mean_abs_shap": 0.020468765992315337
     }
   ]
 }
